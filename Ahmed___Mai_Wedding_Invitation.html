@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed &amp; Mai — Wedding Invitation | December 13, 2026</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cormorant Garamond, Great Vibes, and Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: "#FAF7F2",
+            cream: "#F3EDE2",
+            champagne: "#C5A059",
+            champagneDark: "#A6823E",
+            champagneLight: "#E8D7B7",
+            charcoal: "#2C2926",
+            taupe: "#6E6861",
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', "cursive"],
+            serif: ['"Cormorant Garamond"', "serif"],
+            sans: ['"Montserrat"', "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Custom subtle animations and luxury stationery styling */
+    body {
+      background-color: #faf7f2;
+      color: #2c2926;
+      overflow-x: hidden;
+      background-image: radial-gradient(rgba(197, 160, 89, 0.08) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    /* Gold foil shimmer text effect */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #96722d 0%, #d8b770 48%, #96722d 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Envelope Seal Pulse */
+    @keyframes pulse-ring {
+      0% {
+        transform: scale(0.96);
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.55);
+      }
+      70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 20px rgba(197, 160, 89, 0);
+      }
+      100% {
+        transform: scale(0.96);
+        box-shadow: 0 0 0 0 rgba(197, 160, 89, 0);
+      }
+    }
+
+    .wax-seal {
+      animation: pulse-ring 2.6s infinite;
+      background: radial-gradient(circle at 30% 30%, #dfc182, #9e7a34);
+    }
+
+    /* Reveal on Scroll Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: all 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating subtle botanical sway */
+    @keyframes sway {
+      0%, 100% {
+        transform: rotate(0deg) translateY(0px);
+      }
+      50% {
+        transform: rotate(2deg) translateY(-4px);
+      }
+    }
+    .botanical-sway {
+      animation: sway 6s ease-in-out infinite;
+    }
+
+    /* Floating Golden Sparkles */
+    @keyframes floatSparkle {
+      0% {
+        transform: translateY(100vh) scale(0.6);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.7;
+      }
+      80% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.1);
+        opacity: 0;
+      }
+    }
+    .sparkle {
+      position: fixed;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #e5c687 0%, rgba(197, 160, 89, 0) 70%);
+      pointer-events: none;
+      z-index: 1;
+      animation: floatSparkle linear infinite;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #faf7f2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #d4b886;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-champagne/20 selection:text-charcoal">
+
+  <!-- Ambient Floating Golden Sparkles Container -->
+  <div id="sparkles-container" aria-hidden="true"></div>
+
+  <!-- ==================== INTERACTIVE WAX SEAL ENVELOPE COVER ==================== -->
+  <div
+    id="invitation-cover"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-ivory px-6 text-center transition-all duration-1000 ease-in-out"
+  >
+    <!-- Decorative Outer Stationery Borders -->
+    <div class="pointer-events-none absolute inset-4 sm:inset-8 rounded-3xl border border-champagne/40"></div>
+    <div class="pointer-events-none absolute inset-6 sm:inset-10 rounded-2xl border border-champagne/20"></div>
+
+    <!-- Top Botanical Gold Line-Art SVG -->
+    <svg class="w-40 h-16 text-champagne/80 mb-5 botanical-sway" viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.2">
+      <path d="M20 60 C60 55, 85 35, 100 15 C115 35, 140 55, 180 60" stroke-linecap="round" />
+      <path d="M100 15 C95 32, 80 42, 65 40 C78 30, 90 22, 100 15 Z" fill="currentColor" fill-opacity="0.15" />
+      <path d="M100 15 C105 32, 120 42, 135 40 C122 30, 110 22, 100 15 Z" fill="currentColor" fill-opacity="0.15" />
+      <path d="M72 46 C62 56, 48 58, 38 52 C50 46, 62 44, 72 46 Z" fill="currentColor" fill-opacity="0.15" />
+      <path d="M128 46 C138 56, 152 58, 162 52 C150 46, 138 44, 128 46 Z" fill="currentColor" fill-opacity="0.15" />
+      <circle cx="100" cy="12" r="2.5" fill="currentColor" />
+    </svg>
+
+    <p class="font-sans text-xs sm:text-sm uppercase tracking-[0.35em] text-taupe mb-4">
+      Wedding Invitation
+    </p>
+
+    <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text leading-tight mb-3 px-2">
+      Ahmed &amp; Mai
+    </h1>
+
+    <p class="font-serif italic text-lg sm:text-xl text-taupe mb-2">
+      Sunday, December 13, 2026
+    </p>
+    <p class="font-sans text-xs uppercase tracking-[0.22em] text-champagneDark mb-9">
+      El Galaa Club • Masr El Gedida
+    </p>
+
+    <!-- Wax Seal Interactive Button -->
+    <button
+      id="open-invite-btn"
+      type="button"
+      aria-label="Tap to Open Wedding Invitation"
+      class="wax-seal group relative flex h-28 w-28 sm:h-32 sm:w-32 cursor-pointer flex-col items-center justify-center rounded-full border-2 border-white/60 text-white shadow-xl transition-transform duration-300 hover:scale-105 focus:outline-none"
+    >
+      <div class="pointer-events-none absolute inset-1.5 rounded-full border border-white/35"></div>
+      <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-wider">A &amp; M</span>
+      <span class="mt-1 text-[10px] uppercase tracking-[0.22em] text-white/95 group-hover:tracking-[0.28em] transition-all">
+        Open
+      </span>
+    </button>
+
+    <p class="mt-7 text-xs uppercase tracking-[0.25em] text-taupe/80">
+      Tap to Open Invitation
+    </p>
+  </div>
+
+  <!-- ==================== FLOATING CONTROLS (MUSIC & SHARE) ==================== -->
+  <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+    <!-- Share Button -->
+    <button
+      id="share-btn"
+      type="button"
+      title="Share Invitation"
+      aria-label="Share Invitation"
+      class="flex h-12 w-12 items-center justify-center rounded-full bg-white/95 text-champagneDark shadow-lg backdrop-blur-md border border-champagne/30 transition hover:bg-champagne hover:text-white active:scale-95"
+    >
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+      </svg>
+    </button>
+
+    <!-- Music Toggle Button -->
+    <button
+      id="music-toggle-btn"
+      type="button"
+      title="Mute or Unmute Wedding Melody"
+      aria-label="Toggle Wedding Melody"
+      class="flex h-12 w-12 items-center justify-center rounded-full bg-champagne text-white shadow-lg border border-white/40 transition hover:bg-champagneDark active:scale-95"
+    >
+      <!-- Music Icon (Playing) -->
+      <svg id="music-icon-on" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+      </svg>
+      <!-- Muted Icon -->
+      <svg id="music-icon-off" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Toast Notification Box -->
+  <div
+    id="toast-box"
+    class="pointer-events-none fixed top-5 left-1/2 z-50 -translate-x-1/2 -translate-y-20 opacity-0 transition-all duration-500"
+  >
+    <div class="rounded-full bg-charcoal/95 px-6 py-3 text-sm text-ivory shadow-xl border border-champagne/40 flex items-center gap-2.5 whitespace-nowrap">
+      <span class="h-2 w-2 rounded-full bg-champagne"></span>
+      <span id="toast-message">Notification</span>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN INVITATION CONTENT ==================== -->
+  <main id="main-content" class="relative z-10 mx-auto max-w-4xl px-4 sm:px-8 pb-24">
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative flex min-h-screen flex-col items-center justify-center py-14 text-center">
+      <!-- Luxury Arch Stationery Card Frame -->
+      <div class="relative w-full max-w-xl rounded-t-[180px] rounded-b-3xl bg-white/90 backdrop-blur-sm px-6 sm:px-12 py-14 sm:py-16 shadow-[0_20px_60px_-15px_rgba(166,130,62,0.18)] border border-champagne/35">
+        <!-- Inner Gold Arch Border -->
+        <div class="pointer-events-none absolute inset-3 rounded-t-[170px] rounded-b-2xl border border-champagne/25"></div>
+
+        <!-- Floral Gold Line-Art Crest -->
+        <svg class="w-32 h-14 mx-auto text-champagne mb-4 botanical-sway" viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M25 58 C65 52, 85 35, 100 16 C115 35, 135 52, 175 58" stroke-linecap="round" />
+          <path d="M100 16 C94 32, 80 41, 66 39 C78 29, 90 22, 100 16 Z" fill="currentColor" fill-opacity="0.16" />
+          <path d="M100 16 C106 32, 120 41, 134 39 C122 29, 110 22, 100 16 Z" fill="currentColor" fill-opacity="0.16" />
+          <circle cx="100" cy="12" r="2.5" fill="currentColor" />
+        </svg>
+
+        <p class="font-sans text-[11px] sm:text-xs uppercase tracking-[0.32em] text-champagneDark font-medium mb-3">
+          Together with their families
+        </p>
+
+        <!-- Couple Names -->
+        <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text py-1 leading-none">
+          Ahmed
+        </h1>
+        <p class="font-serif italic text-2xl sm:text-3xl text-champagne my-1">&amp;</p>
+        <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-gradient-text py-1 leading-none">
+          Mai
+        </h1>
+
+        <!-- Decorative Divider -->
+        <div class="flex items-center justify-center gap-3 my-5">
+          <span class="h-[1px] w-14 bg-champagne/45"></span>
+          <svg class="w-4 h-4 text-champagne" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+          </svg>
+          <span class="h-[1px] w-14 bg-champagne/45"></span>
+        </div>
+
+        <p class="font-serif text-lg sm:text-xl text-taupe max-w-md mx-auto leading-relaxed">
+          Request the pleasure of your company at the celebration of their marriage
+        </p>
+
+        <!-- Date, Time & Venue Summary -->
+        <div class="mt-8 pt-6 border-t border-champagne/25">
+          <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark font-semibold">
+            Sunday, December 13, 2026
+          </p>
+          <div class="flex items-center justify-center gap-4 my-2 font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+            <span>13</span>
+            <span class="text-champagne text-xl">•</span>
+            <span>12</span>
+            <span class="text-champagne text-xl">•</span>
+            <span>2026</span>
+          </div>
+          <p class="font-sans text-xs sm:text-sm uppercase tracking-[0.22em] text-charcoal font-medium mt-2">
+            At 8:00 PM
+          </p>
+          <p class="font-serif italic text-base sm:text-lg text-taupe mt-1">
+            El Galaa Club - Masr El Gedida
+          </p>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#countdown-section" class="mt-8 flex flex-col items-center text-taupe/75 hover:text-champagne transition">
+        <span class="text-[10px] uppercase tracking-[0.25em] mb-1">Scroll Down</span>
+        <svg class="w-5 h-5 animate-bounce" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- 2. LIVE COUNTDOWN TIMER SECTION -->
+    <section id="countdown-section" class="reveal py-10">
+      <div class="rounded-3xl bg-cream/90 border border-champagne/30 p-8 sm:p-12 text-center shadow-sm">
+        <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark mb-2">
+          Counting Down The Moments
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal mb-8">
+          Until We Say “I Do”
+        </h2>
+
+        <div class="grid grid-cols-4 gap-2 sm:gap-6 max-w-lg mx-auto">
+          <div class="rounded-2xl bg-white p-3 sm:p-5 shadow-sm border border-champagne/20">
+            <span id="cd-days" class="block font-serif text-3xl sm:text-5xl font-bold text-champagneDark">00</span>
+            <span class="mt-1 block text-[10px] sm:text-xs uppercase tracking-widest text-taupe">Days</span>
+          </div>
+          <div class="rounded-2xl bg-white p-3 sm:p-5 shadow-sm border border-champagne/20">
+            <span id="cd-hours" class="block font-serif text-3xl sm:text-5xl font-bold text-champagneDark">00</span>
+            <span class="mt-1 block text-[10px] sm:text-xs uppercase tracking-widest text-taupe">Hours</span>
+          </div>
+          <div class="rounded-2xl bg-white p-3 sm:p-5 shadow-sm border border-champagne/20">
+            <span id="cd-minutes" class="block font-serif text-3xl sm:text-5xl font-bold text-champagneDark">00</span>
+            <span class="mt-1 block text-[10px] sm:text-xs uppercase tracking-widest text-taupe">Minutes</span>
+          </div>
+          <div class="rounded-2xl bg-white p-3 sm:p-5 shadow-sm border border-champagne/20">
+            <span id="cd-seconds" class="block font-serif text-3xl sm:text-5xl font-bold text-champagneDark">00</span>
+            <span class="mt-1 block text-[10px] sm:text-xs uppercase tracking-widest text-taupe">Seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EVENING TIMELINE / SCHEDULE SECTION -->
+    <section id="schedule-section" class="reveal py-10">
+      <div class="text-center mb-10">
+        <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark mb-2">
+          Order of Events
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+          Evening Schedule
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Milestone 1 -->
+        <div class="rounded-3xl bg-white p-7 text-center border border-champagne/30 shadow-sm transition hover:shadow-md">
+          <div class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cream text-champagneDark border border-champagne/30">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+            </svg>
+          </div>
+          <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-champagneDark mb-1">
+            8:00 PM
+          </p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">
+            Welcome &amp; Zaffa
+          </h3>
+          <p class="text-xs sm:text-sm text-taupe leading-relaxed">
+            Guest arrival, welcome drinks, and the grand entrance celebration of Ahmed &amp; Mai.
+          </p>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="rounded-3xl bg-white p-7 text-center border border-champagne/30 shadow-sm transition hover:shadow-md">
+          <div class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cream text-champagneDark border border-champagne/30">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+            </svg>
+          </div>
+          <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-champagneDark mb-1">
+            9:00 PM
+          </p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">
+            First Dance &amp; Cake
+          </h3>
+          <p class="text-xs sm:text-sm text-taupe leading-relaxed">
+            A romantic first dance together followed by the ceremonial wedding cake cutting.
+          </p>
+        </div>
+
+        <!-- Milestone 3 -->
+        <div class="rounded-3xl bg-white p-7 text-center border border-champagne/30 shadow-sm transition hover:shadow-md">
+          <div class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-cream text-champagneDark border border-champagne/30">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+            </svg>
+          </div>
+          <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-champagneDark mb-1">
+            10:00 PM
+          </p>
+          <h3 class="font-serif text-2xl font-bold text-charcoal mb-2">
+            Dinner &amp; Celebration
+          </h3>
+          <p class="text-xs sm:text-sm text-taupe leading-relaxed">
+            Gala dinner reception, music, and dancing late into an unforgettable night.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. VENUE DETAILS & LOCATION CARD -->
+    <section id="venue-section" class="reveal py-10">
+      <div class="text-center mb-10">
+        <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark mb-2">
+          When &amp; Where
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+          Wedding Venue
+        </h2>
+      </div>
+
+      <div class="rounded-3xl bg-white p-8 sm:p-12 shadow-[0_15px_50px_-15px_rgba(44,41,38,0.08)] border border-champagne/30 text-center relative overflow-hidden">
+        <!-- Corner Decorative Floral SVG -->
+        <svg class="w-24 h-24 text-champagne/20 absolute -top-3 -right-3 rotate-45 pointer-events-none" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M50 10 C60 30, 80 40, 90 50 C70 60, 60 80, 50 90 C40 70, 20 60, 10 50 C30 40, 40 20, 50 10 Z" />
+        </svg>
+
+        <!-- Venue Icon -->
+        <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-cream text-champagneDark border border-champagne/30">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+        </div>
+
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal">
+          El Galaa Club - Masr El Gedida
+        </h3>
+        <p class="font-sans text-xs sm:text-sm uppercase tracking-[0.2em] text-champagneDark font-medium mt-1.5">
+          Heliopolis, Cairo, Egypt
+        </p>
+
+        <div class="my-6 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-sm text-taupe">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>Sunday, December 13, 2026</span>
+          </div>
+          <div class="hidden sm:block text-champagne">•</div>
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-champagne" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            <span>8:00 PM Onwards</span>
+          </div>
+        </div>
+
+        <!-- Embedded Google Map Iframe -->
+        <div class="my-6 overflow-hidden rounded-2xl border border-champagne/30 bg-cream/50 shadow-inner">
+          <iframe
+            title="El Galaa Club Masr El Gedida Map"
+            class="h-60 w-full border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=El%20Galaa%20Club%20Heliopolis%20Cairo&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          ></iframe>
+        </div>
+
+        <!-- Action Buttons: Open in Google Maps & Add to Calendar -->
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=El+Galaa+Club+Heliopolis+Cairo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-champagne px-7 py-3.5 text-sm font-medium text-white shadow-md transition hover:bg-champagneDark active:scale-95"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Open in Google Maps</span>
+          </a>
+
+          <button
+            id="add-calendar-btn"
+            type="button"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-ivory px-7 py-3.5 text-sm font-medium text-charcoal border border-champagne/50 shadow-sm transition hover:bg-cream active:scale-95"
+          >
+            <svg class="w-4 h-4 text-champagneDark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE RSVP & WISHES FORM -->
+    <section id="rsvp-section" class="reveal py-10">
+      <div class="rounded-3xl bg-white p-8 sm:p-12 shadow-[0_15px_50px_-15px_rgba(44,41,38,0.08)] border border-champagne/30">
+        <div class="text-center mb-8">
+          <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark mb-2">
+            Be Our Guest
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+            RSVP &amp; Guest Wishes
+          </h2>
+          <p class="font-serif italic text-base sm:text-lg text-taupe mt-2">
+            Kindly confirm your attendance and leave a warm note for the bride and groom
+          </p>
+        </div>
+
+        <form id="rsvp-form" class="space-y-5 max-w-xl mx-auto">
+          <!-- Guest Name -->
+          <div>
+            <label for="guest-name" class="block text-xs uppercase tracking-wider text-taupe mb-2 font-medium">
+              Full Name
+            </label>
+            <input
+              type="text"
+              id="guest-name"
+              required
+              placeholder="Enter your full name"
+              class="w-full rounded-2xl border border-champagne/40 bg-ivory/60 px-4 py-3.5 text-sm text-charcoal placeholder:text-taupe/50 focus:border-champagne focus:bg-white focus:outline-none transition"
+            />
+          </div>
+
+          <!-- Attendance & Guests Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="attendance" class="block text-xs uppercase tracking-wider text-taupe mb-2 font-medium">
+                Attendance
+              </label>
+              <select
+                id="attendance"
+                class="w-full rounded-2xl border border-champagne/40 bg-ivory/60 px-4 py-3.5 text-sm text-charcoal focus:border-champagne focus:bg-white focus:outline-none transition"
+              >
+                <option value="attending">Joyfully Accepts</option>
+                <option value="declined">Regretfully Declines</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="guest-count" class="block text-xs uppercase tracking-wider text-taupe mb-2 font-medium">
+                Number of Guests
+              </label>
+              <select
+                id="guest-count"
+                class="w-full rounded-2xl border border-champagne/40 bg-ivory/60 px-4 py-3.5 text-sm text-charcoal focus:border-champagne focus:bg-white focus:outline-none transition"
+              >
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests (Family)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Sweet Wish / Message -->
+          <div>
+            <label for="guest-wish" class="block text-xs uppercase tracking-wider text-taupe mb-2 font-medium">
+              Heartfelt Wish for Ahmed &amp; Mai
+            </label>
+            <textarea
+              id="guest-wish"
+              rows="3"
+              required
+              placeholder="Write your heartfelt blessings and wishes for the couple..."
+              class="w-full rounded-2xl border border-champagne/40 bg-ivory/60 px-4 py-3.5 text-sm text-charcoal placeholder:text-taupe/50 focus:border-champagne focus:bg-white focus:outline-none transition"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full rounded-full bg-champagne py-4 text-sm font-semibold uppercase tracking-widest text-white shadow-lg transition hover:bg-champagneDark active:scale-[0.99]"
+          >
+            Send RSVP &amp; Wish
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. LIVE GUESTBOOK / WISHES WALL -->
+    <section id="wishes-section" class="reveal py-8">
+      <div class="text-center mb-8">
+        <p class="font-sans text-xs uppercase tracking-[0.3em] text-champagneDark mb-2">
+          Love &amp; Blessings
+        </p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal">
+          Wishes Wall
+        </h2>
+      </div>
+
+      <div id="wishes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Wishes dynamically populated by JavaScript -->
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-16 border-t border-champagne/25 pt-10 text-center">
+      <p class="font-script text-4xl text-champagneDark mb-2">Ahmed &amp; Mai</p>
+      <p class="font-serif text-base text-taupe">
+        Sunday, December 13, 2026 • El Galaa Club - Masr El Gedida
+      </p>
+      <p class="mt-4 text-[11px] uppercase tracking-[0.25em] text-taupe/65">
+        Forever Begins Today • We Cannot Wait To Celebrate With You
+      </p>
+    </footer>
+  </main>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // 1. Toast Notification Helper (Replaces alert())
+    function showToast(message) {
+      const toastBox = document.getElementById("toast-box");
+      const toastMessage = document.getElementById("toast-message");
+      toastMessage.textContent = message;
+      toastBox.classList.remove("-translate-y-20", "opacity-0");
+      toastBox.classList.add("translate-y-0", "opacity-100");
+
+      setTimeout(() => {
+        toastBox.classList.remove("translate-y-0", "opacity-100");
+        toastBox.classList.add("-translate-y-20", "opacity-0");
+      }, 3200);
+    }
+
+    // 2. Ambient Golden Sparkles Generator
+    function createSparkles() {
+      const container = document.getElementById("sparkles-container");
+      const count = 18;
+      for (let i = 0; i < count; i++) {
+        const sparkle = document.createElement("div");
+        sparkle.className = "sparkle";
+        const size = Math.random() * 8 + 4;
+        sparkle.style.width = `${size}px`;
+        sparkle.style.height = `${size}px`;
+        sparkle.style.left = `${Math.random() * 100}vw`;
+        sparkle.style.animationDuration = `${Math.random() * 12 + 12}s`;
+        sparkle.style.animationDelay = `${Math.random() * 10}s`;
+        container.appendChild(sparkle);
+      }
+    }
+
+    // 3. Lush Romantic Wedding Piano, Harp & String Melody Synthesizer (Canon in D Inspired)
+    let audioCtx = null;
+    let masterGain = null;
+    let reverbNode = null;
+    let isPlaying = false;
+    let melodyTimer = null;
+    let barIndex = 0;
+
+    // Create a warm stereo impulse response for lush concert hall reverb
+    function createWarmReverb(ctx) {
+      const sampleRate = ctx.sampleRate;
+      const length = sampleRate * 2.8;
+      const impulse = ctx.createBuffer(2, length, sampleRate);
+      for (let channel = 0; channel < 2; channel++) {
+        const channelData = impulse.getChannelData(channel);
+        for (let i = 0; i < length; i++) {
+          const decay = Math.pow(1 - i / length, 2.6);
+          channelData[i] = (Math.random() * 2 - 1) * decay;
+        }
+      }
+      const convolver = ctx.createConvolver();
+      convolver.buffer = impulse;
+      return convolver;
+    }
+
+    // Play a warm piano/harp plucked harmonic tone
+    function playPianoHarpNote(freq, startTime, duration, peakGain = 0.055) {
+      if (!audioCtx || !masterGain) return;
+
+      // Fundamental warm triangle + soft sine octave harmonic
+      const osc1 = audioCtx.createOscillator();
+      const osc2 = audioCtx.createOscillator();
+      const filter = audioCtx.createBiquadFilter();
+      const noteGain = audioCtx.createGain();
+
+      osc1.type = "triangle";
+      osc1.frequency.setValueAtTime(freq, startTime);
+
+      osc2.type = "sine";
+      osc2.frequency.setValueAtTime(freq * 2, startTime);
+
+      // Warm lowpass filter to remove any digital brightness
+      filter.type = "lowpass";
+      filter.frequency.setValueAtTime(1150, startTime);
+      filter.frequency.exponentialRampToValueAtTime(420, startTime + duration);
+
+      // Gentle attack and long resonant piano decay
+      noteGain.gain.setValueAtTime(0.0001, startTime);
+      noteGain.gain.linearRampToValueAtTime(peakGain, startTime + 0.06);
+      noteGain.gain.exponentialRampToValueAtTime(peakGain * 0.45, startTime + 0.6);
+      noteGain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+      const harmonicGain = audioCtx.createGain();
+      harmonicGain.gain.setValueAtTime(0.22, startTime);
+
+      osc1.connect(filter);
+      osc2.connect(harmonicGain);
+      harmonicGain.connect(filter);
+      filter.connect(noteGain);
+
+      // Dry + Wet Reverb Routing
+      noteGain.connect(masterGain);
+      if (reverbNode) {
+        const wetSend = audioCtx.createGain();
+        wetSend.gain.setValueAtTime(0.45, startTime);
+        noteGain.connect(wetSend);
+        wetSend.connect(reverbNode);
+      }
+
+      osc1.start(startTime);
+      osc2.start(startTime);
+      osc1.stop(startTime + duration + 0.05);
+      osc2.stop(startTime + duration + 0.05);
+    }
+
+    // Play a silky background string pad chord
+    function playStringPad(freqs, startTime, duration) {
+      if (!audioCtx || !masterGain) return;
+      freqs.forEach((freq) => {
+        const osc = audioCtx.createOscillator();
+        const filter = audioCtx.createBiquadFilter();
+        const padGain = audioCtx.createGain();
+
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(freq, startTime);
+
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(650, startTime);
+
+        padGain.gain.setValueAtTime(0.0001, startTime);
+        padGain.gain.linearRampToValueAtTime(0.022, startTime + 0.9);
+        padGain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration);
+
+        osc.connect(filter);
+        filter.connect(padGain);
+        padGain.connect(masterGain);
+        if (reverbNode) {
+          padGain.connect(reverbNode);
+        }
+
+        osc.start(startTime);
+        osc.stop(startTime + duration + 0.1);
+      });
+    }
+
+    function startWeddingMelody() {
+      if (isPlaying) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!audioCtx) {
+          audioCtx = new AudioContextClass();
+          masterGain = audioCtx.createGain();
+          masterGain.gain.setValueAtTime(0.85, audioCtx.currentTime);
+          masterGain.connect(audioCtx.destination);
+
+          reverbNode = createWarmReverb(audioCtx);
+          reverbNode.connect(masterGain);
+        }
+
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+
+        // Canon in D Major Romantic Wedding Arrangement (8-bar cycle)
+        // Notes in Hz: D3=146.83, A3=220.00, B3=246.94, F#3=185.00, G3=196.00,
+        // D4=293.66, E4=329.63, F#4=369.99, G4=392.00, A4=440.00, B4=493.88, C#5=554.37, D5=587.33, E5=659.25, F#5=739.99
+        const canonProgression = [
+          {
+            pad: [146.83, 220.0, 293.66], // D Major
+            arp: [146.83, 220.0, 293.66, 369.99],
+            melody: [739.99, 659.25], // F#5 -> E5
+          },
+          {
+            pad: [110.0, 164.81, 220.0], // A Major
+            arp: [110.0, 164.81, 220.0, 277.18],
+            melody: [587.33, 554.37], // D5 -> C#5
+          },
+          {
+            pad: [123.47, 185.0, 246.94], // B Minor
+            arp: [123.47, 185.0, 246.94, 293.66],
+            melody: [493.88, 440.0], // B4 -> A4
+          },
+          {
+            pad: [92.5, 138.59, 185.0], // F# Minor
+            arp: [92.5, 138.59, 185.0, 220.0],
+            melody: [392.0, 440.0], // G4 -> A4
+          },
+          {
+            pad: [98.0, 146.83, 196.0], // G Major
+            arp: [98.0, 146.83, 196.0, 246.94],
+            melody: [493.88, 587.33], // B4 -> D5
+          },
+          {
+            pad: [146.83, 220.0, 293.66], // D Major
+            arp: [146.83, 220.0, 293.66, 369.99],
+            melody: [440.0, 369.99], // A4 -> F#4
+          },
+          {
+            pad: [98.0, 146.83, 196.0], // G Major
+            arp: [98.0, 146.83, 196.0, 246.94],
+            melody: [392.0, 493.88], // G4 -> B4
+          },
+          {
+            pad: [110.0, 164.81, 220.0], // A Major
+            arp: [110.0, 164.81, 220.0, 277.18],
+            melody: [440.0, 554.37], // A4 -> C#5
+          },
+        ];
+
+        const beatSec = 0.68; // Gentle romantic wedding tempo (~88 BPM)
+        const barDurationSec = beatSec * 4;
+
+        const scheduleBar = () => {
+          if (!isPlaying) return;
+          const bar = canonProgression[barIndex % canonProgression.length];
+          const now = audioCtx.currentTime + 0.05;
+
+          // Lush warm string pad for the bar
+          playStringPad(bar.pad, now, barDurationSec + 0.4);
+
+          // Gentle harp/piano arpeggio across 4 beats
+          bar.arp.forEach((noteFreq, idx) => {
+            playPianoHarpNote(noteFreq, now + idx * beatSec, 2.4, 0.042);
+          });
+
+          // Expressive top melody notes on beats 1 and 3
+          playPianoHarpNote(bar.melody[0], now, 2.6, 0.062);
+          playPianoHarpNote(bar.melody[1], now + beatSec * 2, 2.6, 0.058);
+
+          barIndex++;
+        };
+
+        isPlaying = true;
+        updateMusicUI();
+        scheduleBar();
+        melodyTimer = setInterval(scheduleBar, barDurationSec * 1000);
+      } catch (err) {
+        console.warn("Web Audio playback requires user interaction:", err);
+      }
+    }
+
+    function stopWeddingMelody() {
+      isPlaying = false;
+      if (melodyTimer) {
+        clearInterval(melodyTimer);
+        melodyTimer = null;
+      }
+      updateMusicUI();
+    }
+
+    function updateMusicUI() {
+      const iconOn = document.getElementById("music-icon-on");
+      const iconOff = document.getElementById("music-icon-off");
+      if (isPlaying) {
+        iconOn.classList.remove("hidden");
+        iconOff.classList.add("hidden");
+      } else {
+        iconOn.classList.add("hidden");
+        iconOff.classList.remove("hidden");
+      }
+    }
+
+    document.getElementById("music-toggle-btn").addEventListener("click", () => {
+      if (isPlaying) {
+        stopWeddingMelody();
+        showToast("Wedding melody muted");
+      } else {
+        startWeddingMelody();
+        showToast("Playing romantic wedding melody");
+      }
+    });
+
+    // 4. Open Invitation Wax Seal Cover
+    document.getElementById("open-invite-btn").addEventListener("click", () => {
+      const cover = document.getElementById("invitation-cover");
+      cover.classList.add("opacity-0", "-translate-y-full", "pointer-events-none");
+      startWeddingMelody();
+      setTimeout(() => {
+        cover.style.display = "none";
+      }, 1000);
+    });
+
+    // 5. Live Countdown Timer targeting December 13, 2026 at 8:00 PM (Cairo Time UTC+2)
+    const weddingDate = new Date("2026-12-13T20:00:00+02:00").getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+
+      if (distance <= 0) {
+        document.getElementById("cd-days").textContent = "00";
+        document.getElementById("cd-hours").textContent = "00";
+        document.getElementById("cd-minutes").textContent = "00";
+        document.getElementById("cd-seconds").textContent = "00";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("cd-seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 6. Add to Calendar (.ics file download — 100% English)
+    document.getElementById("add-calendar-btn").addEventListener("click", () => {
+      const icsContent = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Ahmed & Mai Wedding Invitation//EN",
+        "BEGIN:VEVENT",
+        "UID:ahmed-mai-wedding-20261213@weddinginvite",
+        "DTSTAMP:20260101T120000Z",
+        "DTSTART:20261213T180000Z",
+        "DTEND:20261213T220000Z",
+        "SUMMARY:Ahmed & Mai Wedding Celebration",
+        "DESCRIPTION:Together with their families, Ahmed & Mai request the pleasure of your company at the celebration of their marriage at El Galaa Club - Masr El Gedida.",
+        "LOCATION:El Galaa Club - Masr El Gedida, Heliopolis, Cairo, Egypt",
+        "END:VEVENT",
+        "END:VCALENDAR",
+      ].join("\r\n");
+
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.setAttribute("download", "Ahmed-and-Mai-Wedding.ics");
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast("Wedding event saved to your calendar!");
+    });
+
+    // 7. Share Button (Web Share API with Clipboard Fallback)
+    document.getElementById("share-btn").addEventListener("click", async () => {
+      const shareData = {
+        title: "Ahmed & Mai — Wedding Invitation",
+        text: "You are warmly invited to the wedding celebration of Ahmed & Mai on Sunday, December 13, 2026 at 8:00 PM at El Galaa Club - Masr El Gedida!",
+        url: window.location.href,
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          // Fallback to clipboard copy if dismissed
+        }
+      }
+
+      const tempInput = document.createElement("textarea");
+      tempInput.value = `${shareData.text} ${shareData.url}`;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand("copy");
+      document.body.removeChild(tempInput);
+      showToast("Invitation details copied to clipboard!");
+    });
+
+    // 8. RSVP & Live Wishes Wall (100% English)
+    const initialWishes = [
+      {
+        name: "Sarah & Karim",
+        status: "Joyfully Accepts",
+        wish: "Wishing you both a lifetime filled with endless love, laughter, and cherished memories. Cannot wait to celebrate your big day!",
+      },
+      {
+        name: "Nourhan El-Sayed",
+        status: "Joyfully Accepts",
+        wish: "Congratulations Ahmed & Mai! May your marriage be blessed with joy, harmony, and a beautiful journey together forever.",
+      },
+      {
+        name: "Omar & Hana",
+        status: "Joyfully Accepts",
+        wish: "So thrilled for the two of you! Counting down the days until December 13 at El Galaa Club to celebrate your love story.",
+      },
+    ];
+
+    function loadWishes() {
+      try {
+        const saved = JSON.parse(localStorage.getItem("ahmed_mai_wishes_en"));
+        return Array.isArray(saved) && saved.length > 0 ? saved : initialWishes;
+      } catch {
+        return initialWishes;
+      }
+    }
+
+    function renderWishes() {
+      const grid = document.getElementById("wishes-grid");
+      const wishes = loadWishes();
+      grid.innerHTML = "";
+
+      wishes.forEach((item) => {
+        const card = document.createElement("div");
+        card.className =
+          "rounded-2xl bg-white p-6 shadow-sm border border-champagne/25 flex flex-col justify-between transition hover:shadow-md";
+
+        const badgeColor =
+          item.status === "Joyfully Accepts"
+            ? "bg-champagne/15 text-champagneDark"
+            : "bg-taupe/10 text-taupe";
+
+        card.innerHTML = `
+          <p class="font-serif italic text-base sm:text-lg text-charcoal leading-relaxed mb-4">
+            “${escapeHTML(item.wish)}”
+          </p>
+          <div class="flex items-center justify-between pt-3 border-t border-champagne/15 gap-2">
+            <span class="font-sans text-xs font-semibold text-charcoal">${escapeHTML(item.name)}</span>
+            <span class="rounded-full px-3 py-1 text-[10px] font-medium uppercase tracking-wider whitespace-nowrap ${badgeColor}">
+              ${escapeHTML(item.status)}
+            </span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function escapeHTML(str) {
+      const div = document.createElement("div");
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    document.getElementById("rsvp-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById("guest-name");
+      const attendanceSelect = document.getElementById("attendance");
+      const wishInput = document.getElementById("guest-wish");
+
+      const newWish = {
+        name: nameInput.value.trim(),
+        status: attendanceSelect.value === "attending" ? "Joyfully Accepts" : "Regretfully Declines",
+        wish: wishInput.value.trim(),
+      };
+
+      const currentWishes = loadWishes();
+      currentWishes.unshift(newWish);
+
+      try {
+        localStorage.setItem("ahmed_mai_wishes_en", JSON.stringify(currentWishes));
+      } catch (err) {
+        console.warn("Local storage unavailable");
+      }
+
+      renderWishes();
+      nameInput.value = "";
+      wishInput.value = "";
+      showToast("Thank you! Your RSVP and wish have been posted.");
+    });
+
+    // 9. Scroll Reveal Observer
+    const revealElements = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    revealElements.forEach((el) => observer.observe(el));
+
+    // Initialize sparkles and wishes wall on load
+    window.addEventListener("DOMContentLoaded", () => {
+      createSparkles();
+      renderWishes();
+    });
+  </script>
+</body>
+</html>
